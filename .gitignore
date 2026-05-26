@@ -16,6 +16,13 @@ benchmarks/results/
 # Benchmark datasets (large files, downloaded locally)
 data/longmemeval*
 
+# Runtime palace data (created by the running MCP server — never commit)
+*_palace/
+*.palace/
+.mempalace/
+data/qdrant/
+data/neo4j*/
+
 # OS files
 .DS_Store
 Thumbs.db

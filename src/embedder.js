@@ -16,7 +16,7 @@ export class Embedder {
   async _getPipeline() {
     if (!this._pipe) {
       this._pipe = await pipeline('feature-extraction', this._modelName, {
-        dtype: 'fp32',
+        dtype: 'q8',
         session_options: { intra_op_num_threads: ONNX_THREADS },
       });
     }
